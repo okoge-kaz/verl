@@ -11,5 +11,8 @@
         "initializer_list": "cpp",
         "utility": "cpp"
     },
-    "iis.configDir": ""
+    "iis.configDir": "",
+    "cSpell.words": [
+      "verl"
+    ]
 }
